@@ -23,14 +23,7 @@ src/
   data/       courses.js (data passed to components via props)
   pages/      Login, Register, Home
   styles/     global (design tokens from Figma), ui, layout, auth, home
-```
-
-## Notes
-
-- Reusable components receive data through props (e.g. `CourseCard course={...}`, `Hero title text ctaLabel`).
-- Responsive layout uses CSS media queries (breakpoints 767px / 991px) — no extra library needed.
-- Course/hero images use placeholder photos from picsum.photos. Replace them with the images exported from Figma (put them in `public/` or `src/assets/`).
-- Deploy: `vercel.json` (Vercel) and `public/_redirects` (Netlify) are included so client-side routes work on refresh.
+.
 
 ## Routes
 
